@@ -7,12 +7,7 @@ function NavBar() {
       <div className="navbar-brand">
         <div className="logo">
           <span className="logo-icon">
-            <img
-              src="/LogoDev-job2.jpg"
-              alt="Logo"
-              width="70px"
-              height="70px"
-            />
+            <img src="/LogoDev.jpg" alt="Logo" width="70px" height="70px" />
           </span>
           <span className="logo-text">
             <span className="logo-dev">Dev</span>
